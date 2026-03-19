@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Full height layout */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* Global reset */
+body {
+  @apply m-0 box-border min-w-[320px] min-h-screen font-sans antialiased;
+}
+
+/* Reusable component classes */
+@layer components {
+  .navBtn {
+    @apply border-transparent text-gray-500 hover:text-gray-900 dark:hover:text-white;
+  }
+
+  .card {
+    @apply p-8 rounded-lg shadow-md bg-white dark:bg-gray-800;
+  }
+
+  .link {
+    @apply font-medium text-indigo-500 hover:text-indigo-600;
+  }
+
+  .btn {
+    @apply px-5 py-2 rounded-lg font-medium transition border border-transparent bg-gray-900 text-white hover:border-indigo-500;
+  }
+}
